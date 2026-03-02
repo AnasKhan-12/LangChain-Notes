@@ -1,1 +1,1 @@
-LangChain notes 
+LangChain notes organized
