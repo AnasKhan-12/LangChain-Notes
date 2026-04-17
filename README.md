@@ -1,1 +1,1 @@
-LangChain notes organized
+LangChain notes from the playlist of CampusX
